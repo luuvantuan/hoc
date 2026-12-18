@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/15v6w4x8u9swp.js"
+5:"/_next/static/chunks/3tlr34k5j8nii.js"
+6:"/_next/static/chunks/37yr8v7_tetaa.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+11:I[22016,["$3","$4","$5","$6"],""]
+12:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6"],"$18"]
+1a:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-gym-yoga","children":[["$","p",null,{"className":"small","children":["$","$L11",null,{"href":"/cau-lac-bo/calisthenics/","children":"← CLB Calisthenics"}]}],["$","h1",null,{"children":["Buổi ",6,": ","Toàn thân 25 phút"]}],["$","p",null,{"className":"muted","children":"Sàn nhà, thêm xà hoặc bàn chắc nếu có. Buổi này ráp các bài đã quen thành một vòng."}],["$","p",null,{"children":[["$","b",null,{"children":"Khởi động:"}]," ","Nhảy dây không dây hoặc bước nhanh tại chỗ 2 phút, rồi 10 lần ngồi xổm và 10 cái hít đất chống gối."]}],["$","ol",null,{"className":"gt-path","children":[["$","li","Vòng tập: ngồi xổm",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Vòng tập: ngồi xổm"}],["$","span",null,{"className":"small","children":"Như buổi 3: gối theo mũi chân, gót không nhấc."}],["$","span",null,{"className":"muted small","children":"12 lần."}]]}]]}],["$","li","Vòng tập: hít đất",{"children":[["$","span",null,{"className":"gt-step","children":2}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Vòng tập: hít đất"}],["$","span",null,{"className":"small","children":"Như buổi 1: người thẳng một khối. Chống gối nếu đã mệt."}],["$","span",null,{"className":"muted small","children":"8–12 lần."}]]}]]}],["$","li","Vòng tập: kéo người dưới gầm bàn hoặc hít xà",{"children":[["$","span",null,{"className":"gt-step","children":3}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Vòng tập: kéo người dưới gầm bàn hoặc hít xà"}],["$","span",null,{"className":"small","children":"Như buổi 2: kéo vai xuống trước rồi mới kéo tay."}],["$","span",null,{"className":"muted small","children":"8 lần (hoặc 3–5 lần hít xà)."}]]}]]}],["$","li","Vòng tập: chống cẳng tay và nằm ngửa nâng hông",{"children":[["$","span",null,{"className":"gt-step","children":4}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Vòng tập: chống cẳng tay và nằm ngửa nâng hông"}],["$","span",null,{"className":"small","children":"Như buổi 5 và buổi 3. Làm liền hai bài rồi mới nghỉ."}],["$","span",null,{"className":"muted small","children":"Giữ 30 giây, rồi nâng hông 12 lần. Hết bài này là xong một vòng: nghỉ 90 giây rồi làm vòng tiếp. Tổng 4 vòng."}]]}]]}]]}],["$","p",null,{"children":[["$","b",null,{"children":"Tự kiểm:"}]," ","Vòng cuối vẫn phải giữ đúng tư thế như vòng đầu. Tư thế bắt đầu xấu đi thì dừng, ít vòng hơn vẫn tốt."]}],["$","p",null,{"className":"muted small","children":"Hôm nay mỏi nhiều thì giảm còn một nửa số hiệp. Thấy đau nhói thì dừng. Đang bị chấn thương, mang thai hay có bệnh mạn tính thì hỏi bác sĩ trước khi tập."}],["$","nav",null,{"className":"gt-prevnext","children":[["$","$L11",null,{"className":"btn ghost","href":"/cau-lac-bo/calisthenics/","children":"Lịch 6 buổi"}],["$","$L11",null,{"className":"btn","href":"/cau-lac-bo/calisthenics/buoi-1/","children":["Ngày mai: Buổi ",1," →"]}]]}]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
+e:[["children",{"s":{"n":"buoi","t":"d","k":"buoi-6","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$a","s":"$b"},"c":"$Q10"}]]
+c:[["children",{"s":"calisthenics","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"cau-lac-bo","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buổi 6: Toàn thân 25 phút · CLB Calisthenics | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Thiền, lớp học gia tốc tư duy, kinh doanh, marketing, và y học cổ truyền. Miễn phí."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1a","5",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"YwF5HyECMfBhQlMyQcVck"}
+14:null
+1d:true
+b:300
+b:C
+1c:0
+f:"$undefined"
+d:"$undefined"
+9:"$undefined"
+1b:"$undefined"
+15:"$undefined"

@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/15v6w4x8u9swp.js"
+5:"/_next/static/chunks/3tlr34k5j8nii.js"
+6:"/_next/static/chunks/37yr8v7_tetaa.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+11:I[22016,["$3","$4","$5","$6"],""]
+12:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6"],"$18"]
+1a:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-gym-yoga","children":[["$","p",null,{"className":"small","children":["$","$L11",null,{"href":"/cau-lac-bo/calisthenics/","children":"← CLB Calisthenics"}]}],["$","h1",null,{"children":["Buổi ",2,": ","Lưng và xà 25 phút"]}],["$","p",null,{"className":"muted","children":"Một thanh xà chắc (xà cửa, xà ngoài công viên). Không có xà thì dùng một chiếc bàn chắc, không bị lật."}],["$","p",null,{"children":[["$","b",null,{"children":"Khởi động:"}]," ","Xoay vai 10 vòng mỗi chiều, rồi 2 lần treo người trên xà 15–20 giây (chân chạm đất đỡ bớt nếu cần), nghỉ 30 giây."]}],["$","ol",null,{"className":"gt-path","children":[["$","li","Kéo vai khi treo xà",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Kéo vai khi treo xà"}],["$","span",null,{"className":"small","children":"Treo thẳng tay, không gập khuỷu. Kéo hai bả vai xuống và ra sau làm người nhích lên vài phân, giữ 1 giây rồi thả chậm. Đây là bước đầu của mọi lần hít xà."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 8–10 lần, nghỉ 60 giây."}]]}]]}],["$","li","Hít xà hạ chậm",{"children":[["$","span",null,{"className":"gt-step","children":2}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Hít xà hạ chậm"}],["$","span",null,{"className":"small","children":"Đứng lên ghế để cằm sẵn trên xà, rồi hạ người xuống thật chậm trong 3–5 giây tới khi thẳng tay. Đã hít xà được vài cái thì thay bằng hít xà thường."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 3–5 lần, nghỉ 90 giây."}]]}]]}],["$","li","Kéo người dưới gầm bàn",{"children":[["$","span",null,{"className":"gt-step","children":3}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Kéo người dưới gầm bàn"}],["$","span",null,{"className":"small","children":"Nằm ngửa dưới bàn, hai tay nắm mép bàn rộng bằng vai, người thẳng một khối, gót chạm đất. Kéo ngực lên sát mép bàn, ép hai bả vai lại, rồi hạ chậm. Gập gối để dễ hơn, duỗi chân để khó hơn."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 8–12 lần, nghỉ 60 giây."}]]}]]}],["$","li","Nằm sấp nâng tay hình chữ Y, T",{"children":[["$","span",null,{"className":"gt-step","children":4}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Nằm sấp nâng tay hình chữ Y, T"}],["$","span",null,{"className":"small","children":"Nằm sấp, trán tì nhẹ xuống sàn. Nâng hai tay lên thành chữ Y, giữ 2 giây, hạ xuống; rồi dang ngang thành chữ T. Ngón cái hướng lên trời, không ngửa cổ."}],["$","span",null,{"className":"muted small","children":"2 hiệp, mỗi hiệp 10 lần mỗi kiểu, nghỉ 45 giây."}]]}]]}]]}],["$","p",null,{"children":[["$","b",null,{"children":"Tự kiểm:"}]," ","Phải thấy lưng và sau vai làm việc, không phải chỉ có tay. Vai nhún lên sát tai là đang kéo sai, hãy kéo vai xuống trước."]}],["$","p",null,{"className":"muted small","children":"Hôm nay mỏi nhiều thì giảm còn một nửa số hiệp. Thấy đau nhói thì dừng. Đang bị chấn thương, mang thai hay có bệnh mạn tính thì hỏi bác sĩ trước khi tập."}],["$","nav",null,{"className":"gt-prevnext","children":[["$","$L11",null,{"className":"btn ghost","href":"/cau-lac-bo/calisthenics/","children":"Lịch 6 buổi"}],["$","$L11",null,{"className":"btn","href":"/cau-lac-bo/calisthenics/buoi-3/","children":["Ngày mai: Buổi ",3," →"]}]]}]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
+e:[["children",{"s":{"n":"buoi","t":"d","k":"buoi-2","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$a","s":"$b"},"c":"$Q10"}]]
+c:[["children",{"s":"calisthenics","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"cau-lac-bo","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buổi 2: Lưng và xà 25 phút · CLB Calisthenics | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Thiền, lớp học gia tốc tư duy, kinh doanh, marketing, và y học cổ truyền. Miễn phí."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1a","5",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"YwF5HyECMfBhQlMyQcVck"}
+14:null
+1d:true
+b:300
+b:C
+1c:0
+f:"$undefined"
+d:"$undefined"
+9:"$undefined"
+1b:"$undefined"
+15:"$undefined"

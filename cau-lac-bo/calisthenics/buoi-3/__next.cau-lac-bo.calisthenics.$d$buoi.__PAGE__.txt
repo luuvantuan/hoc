@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/15v6w4x8u9swp.js"
+5:"/_next/static/chunks/3tlr34k5j8nii.js"
+6:"/_next/static/chunks/37yr8v7_tetaa.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+11:I[22016,["$3","$4","$5","$6"],""]
+12:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6"],"$18"]
+1a:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-gym-yoga","children":[["$","p",null,{"className":"small","children":["$","$L11",null,{"href":"/cau-lac-bo/calisthenics/","children":"← CLB Calisthenics"}]}],["$","h1",null,{"children":["Buổi ",3,": ","Chân và mông 25 phút"]}],["$","p",null,{"className":"muted","children":"Sàn nhà và một chiếc ghế hoặc bậc cao ngang đầu gối, đặt sát tường cho khỏi trượt."}],["$","p",null,{"children":[["$","b",null,{"children":"Khởi động:"}]," ","Đi bộ tại chỗ nâng cao gối 1 phút, rồi 2 hiệp 10 lần ngồi xổm nhẹ (chỉ xuống nửa chừng), nghỉ 30 giây."]}],["$","ol",null,{"className":"gt-path","children":[["$","li","Ngồi xổm",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Ngồi xổm"}],["$","span",null,{"className":"small","children":"Hai chân rộng bằng vai, mũi chân hơi mở ra. Ngồi xuống như ngồi ghế, gối đi theo hướng mũi chân, gót không nhấc, lưng thẳng. Xuống sâu tới đâu còn giữ được lưng thẳng thì dừng ở đó."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 15–20 lần, xuống chậm 3 giây. Nghỉ 60 giây."}]]}]]}],["$","li","Chùng chân một chân trên ghế",{"children":[["$","span",null,{"className":"gt-step","children":2}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Chùng chân một chân trên ghế"}],["$","span",null,{"className":"small","children":"Đứng quay lưng lại ghế, gác mu bàn chân sau lên ghế. Hạ người thẳng xuống tới khi đùi trước gần song song sàn, gối trước không đổ vào trong. Vịn tường nếu mất thăng bằng."}],["$","span",null,{"className":"muted small","children":"Mỗi chân 3 hiệp, mỗi hiệp 8–12 lần, nghỉ 60 giây."}]]}]]}],["$","li","Nằm ngửa nâng hông",{"children":[["$","span",null,{"className":"gt-step","children":3}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Nằm ngửa nâng hông"}],["$","span",null,{"className":"small","children":"Nằm ngửa, gối gập, bàn chân sát mông. Đẩy gót xuống sàn, nâng hông lên tới khi vai, hông, gối thành một đường, siết mông 2 giây rồi hạ chậm. Khó hơn: làm từng chân một."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 15 lần, nghỉ 45 giây."}]]}]]}],["$","li","Nhón gót",{"children":[["$","span",null,{"className":"gt-step","children":4}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Nhón gót"}],["$","span",null,{"className":"small","children":"Đứng mũi chân trên mép bậc, gót thò ra ngoài, tay vịn tường. Nhón lên cao hết mức, giữ 1 giây, hạ gót xuống thấp hơn mép bậc."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 15–20 lần, nghỉ 30 giây."}]]}]]}]]}],["$","p",null,{"children":[["$","b",null,{"children":"Tự kiểm:"}]," ","Gối đau nhói thì dừng và giảm độ sâu. Mỏi đùi, mỏi mông là đúng; đau khớp là sai."]}],["$","p",null,{"className":"muted small","children":"Hôm nay mỏi nhiều thì giảm còn một nửa số hiệp. Thấy đau nhói thì dừng. Đang bị chấn thương, mang thai hay có bệnh mạn tính thì hỏi bác sĩ trước khi tập."}],["$","nav",null,{"className":"gt-prevnext","children":[["$","$L11",null,{"className":"btn ghost","href":"/cau-lac-bo/calisthenics/","children":"Lịch 6 buổi"}],["$","$L11",null,{"className":"btn","href":"/cau-lac-bo/calisthenics/buoi-4/","children":["Ngày mai: Buổi ",4," →"]}]]}]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
+e:[["children",{"s":{"n":"buoi","t":"d","k":"buoi-3","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$a","s":"$b"},"c":"$Q10"}]]
+c:[["children",{"s":"calisthenics","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"cau-lac-bo","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buổi 3: Chân và mông 25 phút · CLB Calisthenics | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Thiền, lớp học gia tốc tư duy, kinh doanh, marketing, và y học cổ truyền. Miễn phí."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1a","5",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"YwF5HyECMfBhQlMyQcVck"}
+14:null
+1d:true
+b:300
+b:C
+1c:0
+f:"$undefined"
+d:"$undefined"
+9:"$undefined"
+1b:"$undefined"
+15:"$undefined"
