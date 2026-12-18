@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/hoc-tinh/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/hoc-tinh/_next/static/chunks/15v6w4x8u9swp.js"
+5:"/hoc-tinh/_next/static/chunks/35d4k6ra7yg3i.js"
+6:"/hoc-tinh/_next/static/chunks/37yr8v7_tetaa.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:"/hoc-tinh/_next/static/chunks/1pjyvmuq589t5.js"
+10:"/hoc-tinh/_next/static/chunks/1fzubyx-8u99v.js"
+11:"/hoc-tinh/_next/static/chunks/2f2ermmi5gonr.js"
+12:I[22016,["$3","$4","$5","$6","$f","$10","$11"],""]
+13:I[590,["$3","$4","$5","$6","$f","$10","$11"],"default"]
+14:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$3","$4","$5","$6"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4","$5","$6"],"$1a"]
+1c:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page gt-lesson area-thien-vipassana","children":[["$","p",null,{"className":"small","children":["$","$L12",null,{"href":"/khoa/tu-niem-xu-bon-nen-tang-chanh-niem/","children":["← ","Tứ niệm xứ: bốn nền tảng chánh niệm"]}]}],["$","h1",null,{"children":["Bài"," ",5,": ","Niệm pháp: thấy các quy luật của thân tâm"]}],["$","p",null,{"className":"muted","children":"Niệm pháp là thấy thân tâm vận hành theo quy luật: chướng ngại đến rồi đi, kinh nghiệm được ghép từ nhiều phần, tiếp xúc dẫn tới cảm giác rồi phản ứng. Bài này giới thiệu đơn giản, để thấy chứ không để học thuộc."}],["$","$L13",null,{"slug":"vp-k58-5-niem-phap","courseName":"Tứ niệm xứ: bốn nền tảng chánh niệm","shortTitle":"Niệm pháp: thấy các quy luật của thân tâm","slugs":["vp-k58-1-tong-quan-tu-niem-xu","vp-k58-2-niem-than","vp-k58-3-niem-tho","vp-k58-4-niem-tam","vp-k58-5-niem-phap","vp-k58-6-mot-buoi-thuc-hanh"],"courseHref":"/khoa/tu-niem-xu-bon-nen-tang-chanh-niem/","isLast":false}],["$","nav",null,{"className":"gt-prevnext","children":[["$","$L12",null,{"className":"btn ghost","href":"/posts/vp-k58-4-niem-tam/","children":["← ","Bài"," ",4]}],["$","$L12",null,{"className":"btn","href":"/posts/vp-k58-6-mot-buoi-thuc-hanh/","children":["Bài"," ",6," →"]}]]}]]}],[["$","script","script-0",{"src":"/hoc-tinh/_next/static/chunks/1pjyvmuq589t5.js","async":true}],["$","script","script-1",{"src":"/hoc-tinh/_next/static/chunks/1fzubyx-8u99v.js","async":true}],["$","script","script-2",{"src":"/hoc-tinh/_next/static/chunks/2f2ermmi5gonr.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"vp-k58-5-niem-phap","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"posts","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Niệm pháp: thấy các quy luật của thân tâm · Tứ niệm xứ: bốn nền tảng chánh niệm | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Niệm pháp là thấy thân tâm vận hành theo quy luật: chướng ngại đến rồi đi, kinh nghiệm được ghép từ nhiều phần, tiếp xúc dẫn tới cảm giác rồi phản ứng. Bài này giới thiệu đơn giản, để thấy chứ không để học thuộc."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/hoc-tinh/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/hoc-tinh/icons/apple-180.png"}],["$","$L1c","5",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$b"}},"a":"$@1e","u":"$@1f","b":"h2MLvTSoYHwKQsBAV5uEq"}
+16:null
+1f:true
+b:300
+b:C
+1e:0
+d:"$undefined"
+9:"$undefined"
+1d:"$undefined"
+17:"$undefined"
