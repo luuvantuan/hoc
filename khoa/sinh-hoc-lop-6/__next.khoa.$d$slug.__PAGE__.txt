@@ -5,33 +5,34 @@
 6:"/_next/static/chunks/0qijeoeqxiux0.js"
 7:I[39756,["$3","$4","$5","$6"],"default"]
 8:I[37457,["$3","$4","$5","$6"],"default"]
-f:"/_next/static/chunks/2q1p-nhm_mmrp.js"
-10:"/_next/static/chunks/3-p2r7zmq57d2.js"
-11:"/_next/static/chunks/405pf9euir3_g.js"
+f:"/_next/static/chunks/1qg6yc34m5gbj.js"
+10:"/_next/static/chunks/305e0p3zvuuqk.js"
+11:"/_next/static/chunks/2z2vo1lybdy_3.js"
 12:I[22016,["$3","$4","$5","$6","$f","$10","$11"],""]
 13:I[64150,["$3","$4","$5","$6","$f","$10","$11"],"default"]
 14:I[17875,["$3","$4","$5","$6","$f","$10","$11"],"CourseToolLinks"]
-15:I[79544,["$3","$4","$5","$6","$f","$10","$11"],"AddLesson"]
-16:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
-17:"$Sreact.suspense"
-1a:"ViewportBoundary"
-1b:I[97367,["$3","$4","$5","$6"],"$1a"]
-1c:"MetadataBoundary"
-1d:I[97367,["$3","$4","$5","$6"],"$1c"]
-1e:I[27201,["$3","$4","$5","$6"],"IconMark"]
+15:I[79544,["$3","$4","$5","$6","$f","$10","$11"],"CourseAdmin"]
+16:I[79544,["$3","$4","$5","$6","$f","$10","$11"],"AddLesson"]
+17:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$3","$4","$5","$6"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$3","$4","$5","$6"],"$1d"]
+1f:I[27201,["$3","$4","$5","$6"],"IconMark"]
 a:X
 a:C
 b:X
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-pho-thong","children":[["$","p",null,{"className":"small","children":["$","$L12",null,{"href":"/truong-hoc/lop-6/","children":["← ","Phòng học lớp 6"]}]}],["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Sinh học lớp 6"}],["$","p",null,{"className":"muted","children":"Tóm tắt kiến thức trọng tâm môn Sinh học lớp 6 theo chương trình giáo dục phổ thông 2018."}],["$","$L12",null,{"className":"btn","href":"/posts/pt-lop-6-sinh-hoc/","children":"Bắt đầu học"}],["$","$L13",null,{"slugs":["pt-lop-6-sinh-hoc","pt-lop-6-sinh-hoc-2","pt-lop-6-sinh-hoc-3","pt-lop-6-sinh-hoc-4","pt-lop-6-sinh-hoc-5"]}],["$","$L14",null,{"slug":"sinh-hoc-lop-6","school":true,"grade":6}]]}],false,["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (5)"}],["$","ol",null,{"className":"gt-lessons","children":[["$","li","pt-lop-6-sinh-hoc",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Tổng quan Sinh học lớp 6"}]]}]}],["$","li","pt-lop-6-sinh-hoc-2",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-2/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Chương 5 (Bài 18–21). Tế bào — đơn vị cơ sở của sự sống"}]]}]}],["$","li","pt-lop-6-sinh-hoc-3",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-3/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Chương 6 (Bài 22–24) và Chương 7 (Bài 25–26). Từ tế bào đến cơ thể; phân loại thế giới sống"}]]}]}],["$","li","pt-lop-6-sinh-hoc-4",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-4/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Chương 7 (Bài 27–33). Vi khuẩn, virus, nguyên sinh vật, nấm"}]]}]}],["$","li","pt-lop-6-sinh-hoc-5",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-5/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Chương 7 (Bài 34–39). Thực vật, động vật, đa dạng sinh học"}]]}]}]]}],["$","$L15",null,{"courseNo":1606,"courseName":"Sinh học lớp 6","courseSlug":"sinh-hoc-lop-6","nextNo":6}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2q1p-nhm_mmrp.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3-p2r7zmq57d2.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/405pf9euir3_g.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$b"}}]]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-pho-thong","children":[["$","p",null,{"className":"small","children":["$","$L12",null,{"href":"/truong-hoc/lop-6/","children":["← ","Phòng học lớp 6"]}]}],["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Sinh học lớp 6"}],["$","p",null,{"className":"muted","children":"Tóm tắt kiến thức trọng tâm môn Sinh học lớp 6 theo chương trình giáo dục phổ thông 2018."}],["$","$L12",null,{"className":"btn","href":"/posts/pt-lop-6-sinh-hoc/","children":"Bắt đầu học"}],["$","$L13",null,{"slugs":["pt-lop-6-sinh-hoc","pt-lop-6-sinh-hoc-2","pt-lop-6-sinh-hoc-3","pt-lop-6-sinh-hoc-4","pt-lop-6-sinh-hoc-5"]}],["$","$L14",null,{"slug":"sinh-hoc-lop-6","school":true,"grade":6}]]}],["$","$L15",null,{"slug":"sinh-hoc-lop-6","name":"Sinh học lớp 6","subtitle":"Tóm tắt kiến thức trọng tâm môn Sinh học lớp 6 theo chương trình giáo dục phổ thông 2018.","image":"","hidden":false}],false,["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (5)"}],["$","ol",null,{"className":"gt-lessons","children":[["$","li","pt-lop-6-sinh-hoc",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Tổng quan Sinh học lớp 6"}]]}]}],["$","li","pt-lop-6-sinh-hoc-2",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-2/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Chương 5 (Bài 18–21). Tế bào — đơn vị cơ sở của sự sống"}]]}]}],["$","li","pt-lop-6-sinh-hoc-3",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-3/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Chương 6 (Bài 22–24) và Chương 7 (Bài 25–26). Từ tế bào đến cơ thể; phân loại thế giới sống"}]]}]}],["$","li","pt-lop-6-sinh-hoc-4",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-4/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Chương 7 (Bài 27–33). Vi khuẩn, virus, nguyên sinh vật, nấm"}]]}]}],["$","li","pt-lop-6-sinh-hoc-5",{"children":["$","$L12",null,{"href":"/posts/pt-lop-6-sinh-hoc-5/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Chương 7 (Bài 34–39). Thực vật, động vật, đa dạng sinh học"}]]}]}]]}],["$","$L16",null,{"courseNo":1606,"courseName":"Sinh học lớp 6","courseSlug":"sinh-hoc-lop-6","nextNo":6}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1qg6yc34m5gbj.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$b"}}]]
 c:[["children",{"s":{"n":"slug","t":"d","k":"sinh-hoc-lop-6","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
 1:[["children",{"s":"khoa","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sinh học lớp 6 | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Tóm tắt kiến thức trọng tâm môn Sinh học lớp 6 theo chương trình giáo dục phổ thông 2018."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1e","5",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$b"}},"a":"$@20","u":"$@21","b":"dYa9-9tXCBV_M8qUvFSeS"}
-18:null
-21:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sinh học lớp 6 | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Tóm tắt kiến thức trọng tâm môn Sinh học lớp 6 theo chương trình giáo dục phổ thông 2018."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1f","5",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$b"}},"a":"$@21","u":"$@22","b":"BeCsMqH0ZsyrcniMKcUIH"}
+19:null
+22:true
 b:300
 b:C
-20:0
+21:0
 d:"$undefined"
 9:"$undefined"
-1f:"$undefined"
-19:"$undefined"
+20:"$undefined"
+1a:"$undefined"
