@@ -5,34 +5,35 @@
 6:"/_next/static/chunks/0qijeoeqxiux0.js"
 7:I[39756,["$3","$4","$5","$6"],"default"]
 8:I[37457,["$3","$4","$5","$6"],"default"]
-f:"/_next/static/chunks/1qg6yc34m5gbj.js"
+f:"/_next/static/chunks/2qpwuh-nfzr3v.js"
 10:"/_next/static/chunks/305e0p3zvuuqk.js"
 11:"/_next/static/chunks/2z2vo1lybdy_3.js"
 12:I[22016,["$3","$4","$5","$6","$f","$10","$11"],""]
 13:I[64150,["$3","$4","$5","$6","$f","$10","$11"],"default"]
 14:I[17875,["$3","$4","$5","$6","$f","$10","$11"],"CourseToolLinks"]
 15:I[79544,["$3","$4","$5","$6","$f","$10","$11"],"CourseAdmin"]
-16:I[79544,["$3","$4","$5","$6","$f","$10","$11"],"AddLesson"]
-17:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[97367,["$3","$4","$5","$6"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[97367,["$3","$4","$5","$6"],"$1d"]
-1f:I[27201,["$3","$4","$5","$6"],"IconMark"]
+16:I[79544,["$3","$4","$5","$6","$f","$10","$11"],"Sortable"]
+17:I[79544,["$3","$4","$5","$6","$f","$10","$11"],"AddLesson"]
+18:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1c:"ViewportBoundary"
+1d:I[97367,["$3","$4","$5","$6"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$3","$4","$5","$6"],"$1e"]
+20:I[27201,["$3","$4","$5","$6"],"IconMark"]
 a:X
 a:C
 b:X
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-ngoai-ngu gt-lang-tieng-tay-ban-nha","children":[["$","p",null,{"className":"small","children":["$","$L12",null,{"href":"/cau-lac-bo/tieng-tay-ban-nha/","children":["← ","Câu lạc bộ"]}]}],["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Geografía del mundo hispanohablante"}],["$","p",null,{"className":"muted","children":"Bản đồ các nước nói tiếng Tây Ban Nha: địa lí Tây Ban Nha, Mỹ Latin, Andes, Amazon và Patagonia."}],["$","$L12",null,{"className":"btn","href":"/posts/kp-k24-1-mundo-hispano/","children":"Bắt đầu học"}],["$","$L13",null,{"slugs":["kp-k24-1-mundo-hispano","kp-k24-2-geografia-espana","kp-k24-3-america-latina"]}],["$","$L14",null,{"slug":"geografia-del-mundo-hispanohablante","school":false}]]}],["$","$L15",null,{"slug":"geografia-del-mundo-hispanohablante","name":"Geografía del mundo hispanohablante","subtitle":"Bản đồ các nước nói tiếng Tây Ban Nha: địa lí Tây Ban Nha, Mỹ Latin, Andes, Amazon và Patagonia.","image":"","hidden":false}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Bản đồ thế giới nói tiếng Tây Ban Nha"}],["$","li","1",{"children":"Địa lí Tây Ban Nha"}],["$","li","2",{"children":"Andes, Amazon và Patagonia"}]]}]]}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (3)"}],["$","ol",null,{"className":"gt-lessons","children":[["$","li","kp-k24-1-mundo-hispano",{"children":["$","$L12",null,{"href":"/posts/kp-k24-1-mundo-hispano/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Thế giới nói tiếng Tây Ban Nha"}]]}]}],["$","li","kp-k24-2-geografia-espana",{"children":["$","$L12",null,{"href":"/posts/kp-k24-2-geografia-espana/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Tây Ban Nha — núi, sông và đảo"}]]}]}],["$","li","kp-k24-3-america-latina",{"children":["$","$L12",null,{"href":"/posts/kp-k24-3-america-latina/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Mỹ Latin — Andes, Amazon và Patagonia"}]]}]}]]}],["$","$L16",null,{"courseNo":2401,"courseName":"Geografía del mundo hispanohablante","courseSlug":"geografia-del-mundo-hispanohablante","nextNo":4}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1qg6yc34m5gbj.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$b"}}]]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-ngoai-ngu gt-lang-tieng-tay-ban-nha","children":[["$","p",null,{"className":"small","children":["$","$L12",null,{"href":"/cau-lac-bo/tieng-tay-ban-nha/","children":["← ","Câu lạc bộ"]}]}],["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Geografía del mundo hispanohablante"}],["$","p",null,{"className":"muted","children":"Bản đồ các nước nói tiếng Tây Ban Nha: địa lí Tây Ban Nha, Mỹ Latin, Andes, Amazon và Patagonia."}],["$","$L12",null,{"className":"btn","href":"/posts/kp-k24-1-mundo-hispano/","children":"Bắt đầu học"}],["$","$L13",null,{"slugs":["kp-k24-1-mundo-hispano","kp-k24-2-geografia-espana","kp-k24-3-america-latina"]}],["$","$L14",null,{"slug":"geografia-del-mundo-hispanohablante","school":false}]]}],["$","$L15",null,{"slug":"geografia-del-mundo-hispanohablante","name":"Geografía del mundo hispanohablante","subtitle":"Bản đồ các nước nói tiếng Tây Ban Nha: địa lí Tây Ban Nha, Mỹ Latin, Andes, Amazon và Patagonia.","image":"","hidden":false}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Bản đồ thế giới nói tiếng Tây Ban Nha"}],["$","li","1",{"children":"Địa lí Tây Ban Nha"}],["$","li","2",{"children":"Andes, Amazon và Patagonia"}]]}]]}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (3)"}],["$","$L16",null,{"listKey":"khoa:geografia-del-mundo-hispanohablante","ids":["kp-k24-1-mundo-hispano","kp-k24-2-geografia-espana","kp-k24-3-america-latina"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","kp-k24-1-mundo-hispano",{"children":["$","$L12",null,{"href":"/posts/kp-k24-1-mundo-hispano/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Thế giới nói tiếng Tây Ban Nha"}]]}]}],["$","li","kp-k24-2-geografia-espana",{"children":["$","$L12",null,{"href":"/posts/kp-k24-2-geografia-espana/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Tây Ban Nha — núi, sông và đảo"}]]}]}],["$","li","kp-k24-3-america-latina",{"children":["$","$L12",null,{"href":"/posts/kp-k24-3-america-latina/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Mỹ Latin — Andes, Amazon và Patagonia"}]]}]}]]}],["$","$L17",null,{"courseNo":2401,"courseName":"Geografía del mundo hispanohablante","courseSlug":"geografia-del-mundo-hispanohablante","nextNo":4}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2qpwuh-nfzr3v.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$b"}}]]
 c:[["children",{"s":{"n":"slug","t":"d","k":"geografia-del-mundo-hispanohablante","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
 1:[["children",{"s":"khoa","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Geografía del mundo hispanohablante | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Bản đồ các nước nói tiếng Tây Ban Nha: địa lí Tây Ban Nha, Mỹ Latin, Andes, Amazon và Patagonia."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1f","5",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$b"}},"a":"$@21","u":"$@22","b":"CXFK6kzMRN8LXCL1VoWSj"}
-19:null
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Geografía del mundo hispanohablante | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Bản đồ các nước nói tiếng Tây Ban Nha: địa lí Tây Ban Nha, Mỹ Latin, Andes, Amazon và Patagonia."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L20","5",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$b"}},"a":"$@22","u":"$@23","b":"i4wwNkyVzziuJxdaqIiKG"}
+1a:null
+23:true
 b:300
 b:C
-21:0
+22:0
 d:"$undefined"
 9:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+21:"$undefined"
+1b:"$undefined"

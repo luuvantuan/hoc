@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/2b84fgqrwsokq.css","style"]
-:HL["/_next/static/chunks/2j6hnfpvrwunl.css","style"]
+:HL["/_next/static/chunks/3r0r00ukctl9i.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"pt-lop-10-giao-duc-kinh-te-va-phap-luat-15","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"posts","h":131136,"c":"$Q2"}]]
-0:{"b":"CXFK6kzMRN8LXCL1VoWSj","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"i4wwNkyVzziuJxdaqIiKG","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
