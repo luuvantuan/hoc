@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/2b84fgqrwsokq.css","style"]
-:HL["/_next/static/chunks/2qvq9hn2splhe.css","style"]
+:HL["/_next/static/chunks/1luw6md83toz4.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"pt-lop-12-toan-21","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"posts","h":131136,"c":"$Q2"}]]
-0:{"b":"p82gVKB0Q9K1WeCW7rED3","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"8PrflgC5Hmn-wBe12NMJG","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
