@@ -1,0 +1,37 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/36rtusm-3jqed.js"
+5:"/_next/static/chunks/3tlr34k5j8nii.js"
+6:"/_next/static/chunks/0qijeoeqxiux0.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:"/_next/static/chunks/41hphb0pcifa0.js"
+10:"/_next/static/chunks/2z2vo1lybdy_3.js"
+11:"/_next/static/chunks/3lo5fikeus1tv.js"
+12:"/_next/static/chunks/30kimzcssrdl0.js"
+13:"/_next/static/chunks/2u7k6dritvv1v.js"
+14:I[22016,["$3","$4","$5","$6","$f","$10","$11","$12","$13"],""]
+15:I[590,["$3","$4","$5","$6","$f","$10","$11","$12","$13"],"default"]
+16:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$3","$4","$5","$6"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$3","$4","$5","$6"],"$1c"]
+1e:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page gt-lesson area-duong-sinh","children":[["$","p",null,{"className":"small","children":["$","$L14",null,{"href":"/khoa/kinh-lac-huyet-vi-va-xoa-bop-bam-huyet/","children":["← ","Kinh lạc, huyệt vị và xoa bóp bấm huyệt"]}]}],["$","h1",null,{"children":["Bài"," ",3,": ","Mười huyệt thường dùng và những huyệt phải tránh khi mang thai"]}],["$","p",null,{"className":"muted","children":"Mười huyệt dễ tìm, hay được dùng trong tự xoa bóp: vị trí, cách tìm, tác dụng theo YHCT và điều bằng chứng hiện nay cho biết. Kèm danh sách huyệt và vùng phải tránh khi mang thai."}],["$","$L15",null,{"slug":"yh-k70-3-muoi-huyet","courseSlug":"kinh-lac-huyet-vi-va-xoa-bop-bam-huyet","title":"Bài 3: Mười huyệt thường dùng và những huyệt phải tránh khi mang thai","courseName":"Kinh lạc, huyệt vị và xoa bóp bấm huyệt","shortTitle":"Mười huyệt thường dùng và những huyệt phải tránh khi mang thai","slugs":["yh-k70-1-kinh-lac","yh-k70-2-tim-huyet","yh-k70-3-muoi-huyet","yh-k70-4-thu-thuat-xoa-bop","yh-k70-5-tu-xoa-bop","yh-k70-6-cham-cuu-ngay-nay"],"courseHref":"/khoa/kinh-lac-huyet-vi-va-xoa-bop-bam-huyet/","isLast":false}],["$","nav",null,{"className":"gt-prevnext","children":[["$","$L14",null,{"className":"btn ghost","href":"/posts/yh-k70-2-tim-huyet/","children":["← ","Bài"," ",2]}],["$","$L14",null,{"className":"btn","href":"/posts/yh-k70-4-thu-thuat-xoa-bop/","children":["Bài"," ",4," →"]}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/41hphb0pcifa0.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3lo5fikeus1tv.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/30kimzcssrdl0.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/2u7k6dritvv1v.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"yh-k70-3-muoi-huyet","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"posts","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mười huyệt thường dùng và những huyệt phải tránh khi mang thai · Kinh lạc, huyệt vị và xoa bóp bấm huyệt | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Mười huyệt dễ tìm, hay được dùng trong tự xoa bóp: vị trí, cách tìm, tác dụng theo YHCT và điều bằng chứng hiện nay cho biết. Kèm danh sách huyệt và vùng phải tránh khi mang thai."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1e","5",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$b"}},"a":"$@20","u":"$@21","b":"3uRefjrzgWyVup-CRCUjj"}
+18:null
+21:true
+b:300
+b:C
+20:0
+d:"$undefined"
+9:"$undefined"
+1f:"$undefined"
+19:"$undefined"
