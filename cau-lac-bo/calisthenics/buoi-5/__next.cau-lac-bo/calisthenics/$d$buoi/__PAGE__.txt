@@ -1,0 +1,37 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1kb8pp2ojo1ny.js"
+4:"/_next/static/chunks/0074daf2a7n5q.js"
+5:"/_next/static/chunks/3tlr34k5j8nii.js"
+6:"/_next/static/chunks/2lwyqr89m9iq5.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+11:I[22016,["$3","$4","$5","$6"],""]
+17:"ViewportBoundary"
+18:I[97367,["$3","$4","$5","$6"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3","$4","$5","$6"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page gt-cali","children":[["$","p",null,{"className":"small","children":["$","$L11",null,{"href":"/cau-lac-bo/calisthenics/","children":"← CLB Calisthenics"}]}],["$","h1",null,{"children":["Buổi ",5,": ","Chân 20 phút"]}],[["$","p",null,{"className":"muted","children":"Một bàn hay cột chắc để vịn, một chỗ móc dây thấp gần sàn, tấm thảm. Dây kháng lực."}],["$","h2",null,{"children":"Khởi động"}],["$","ol",null,{"className":"gt-path","children":[["$","li","Ngồi xổm sâu với dây quanh cổ chân",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Ngồi xổm sâu với dây quanh cổ chân"}],["$","span",null,{"className":"small","children":"Quấn dây quanh hai cẳng chân, ngay trên mắt cá. Đứng rộng chân khoảng gấp rưỡi vai. Ngồi xuống tự nhiên, lưng thẳng, dừng 1 giây ở dưới rồi đứng lên."}],["$","span",null,{"className":"muted small","children":"4 hiệp, mỗi hiệp 10 lần, nghỉ 30 giây."}],["$","span",null,{"className":"small gt-band","children":["🎗️ ","Dây nhẹ quấn vài vòng quanh cổ chân (trong video dây màu cam)."]}]]}]]}]]}],["$","h2",null,{"children":"Bài chính"}],["$","ol",null,{"className":"gt-path","children":[["$","li","Ngồi xổm ngả người ra sau, vịn bàn",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Ngồi xổm ngả người ra sau, vịn bàn"}],["$","span",null,{"className":"small","children":"Đứng đối diện bàn chắc, tay vịn giữ thăng bằng. Đẩy gối ra trước và xuống, người ngả ra sau, từ gối tới vai giữ thành một đường thẳng, hông không gập, lưng không ưỡn. Đùi trước làm việc chính."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 10 lần, làm có kiểm soát, nghỉ 30 giây."}],"$undefined"]}]]}],["$","li","Gập hông với dây",{"children":[["$","span",null,{"className":"gt-step","children":2}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Gập hông với dây"}],["$","span",null,{"className":"small","children":"Đứng lên dây, hai chân rộng bằng vai, hai đầu dây bắt chéo và giữ trước ngực. Lưng thẳng, gập hông đưa người ra trước, dừng 1 giây ở dưới, rồi đạp gót xuống sàn đứng thẳng dậy, siết mông và đùi sau."}],["$","span",null,{"className":"muted small","children":"3 hiệp: 8, 8 rồi 11 lần, nghỉ 30 giây."}],["$","span",null,{"className":"small gt-band","children":["🎗️ ","Dây nặng: trong video chồng hai dây xanh và tím."]}]]}]]}],["$","li","Ngồi xổm một chân, vịn cột",{"children":[["$","span",null,{"className":"gt-step","children":3}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Ngồi xổm một chân, vịn cột"}],["$","span",null,{"className":"small","children":"Đứng một chân, một tay vịn cột hay khung cửa cho vững, chân kia duỗi ra trước. Hạ người xuống thật sâu trên chân trụ rồi đẩy lên. Tay chỉ để giữ thăng bằng, sức đẩy lên là của chân."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 11–12 lần, các hiệp đổi chân luân phiên, nghỉ 30 giây."}],"$undefined"]}]]}],["$","li","Nằm sấp co chân với dây",{"children":[["$","span",null,{"className":"gt-step","children":4}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Nằm sấp co chân với dây"}],["$","span",null,{"className":"small","children":"Móc dây vào chỗ chắc thấp gần sàn, vòng đầu kia quanh một cổ chân. Nằm sấp, chống cẳng tay, thân trên giữ yên. Co gót về phía mông, siết đùi sau ở cuối, rồi hạ chậm."}],["$","span",null,{"className":"muted small","children":"Mỗi chân 2 hiệp, mỗi hiệp 10 lần, nghỉ 30 giây."}],["$","span",null,{"className":"small gt-band","children":["🎗️ ","Dây đen."]}]]}]]}]]}],["$","p",null,{"children":["$L12"," ","Lưng luôn thẳng khi ngồi xổm và gập hông. Đau nhói ở gối thì giảm độ sâu; mỏi đùi, mỏi mông là đúng."]}]],"$L13","$L14"]}],null,"$L15"]}],"p":"$@16","v":null,"s":"$b"}}]]
+e:[["children",{"s":{"n":"buoi","t":"d","k":"buoi-5","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$a","s":"$b"},"c":"$Q10"}]]
+c:[["children",{"s":"calisthenics","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"cau-lac-bo","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buổi 5: Chân 20 phút · CLB Calisthenics | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1c","5",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$b"}},"a":"$@1e","u":"$@1f","b":"KVNaPJSr3YGpaep6NSyZf"}
+20:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+12:["$","b",null,{"children":"Tự kiểm:"}]
+13:["$","p",null,{"className":"muted small","children":"Hôm nay mỏi nhiều thì giảm còn một nửa số hiệp. Thấy đau nhói thì dừng. Xem dây trước khi tập, dây nứt hay sờn thì thay. Đang bị chấn thương, mang thai hay có bệnh mạn tính thì hỏi bác sĩ trước khi tập."}]
+14:["$","nav",null,{"className":"gt-prevnext","children":[["$","$L11",null,{"className":"btn ghost","href":"/cau-lac-bo/calisthenics/","children":"Lịch 6 buổi"}],["$","$L11",null,{"className":"btn","href":"/cau-lac-bo/calisthenics/buoi-6/","children":["Ngày mai: Buổi ",6," →"]}]]}]
+15:["$","$L20",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+1f:true
+b:300
+21:null
+b:C
+1e:0
+f:"$undefined"
+d:"$undefined"
+9:"$undefined"
+1d:"$undefined"
+16:"$undefined"
