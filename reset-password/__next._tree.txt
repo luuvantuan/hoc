@@ -2,4 +2,4 @@
 :HL["/_next/static/chunks/290y6byz0i0db.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"reset-password","h":64,"c":"$Q2"}]]
-0:{"b":"jv77eKAs0gNO-W8UoTEoi","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"aUmWRGv0wb74M3rWbuxwI","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
